@@ -1,0 +1,49 @@
+:root {
+  --green: #16a34a;
+  --green-dark: #15803d;
+  --bg: #f0fdf4;
+  --card: #ffffff;
+  --text: #064e3b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  background: var(--green);
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+button:active {
+  background: var(--green-dark);
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: 1px solid #bbf7d0;
+  font-size: 15px;
+}
+
+h2 {
+  margin-top: 0;
+}
